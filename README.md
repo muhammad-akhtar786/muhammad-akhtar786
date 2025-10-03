@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Muhammad Akhtar and I'm a Front-End web developer, from Pakistan</h2>
+<h2 align="left">Hi 👋!As the lead developer at Akhtar Solutions, my passion lies in crafting powerful web and mobile applications that blend sleek design with solid engineering. I transform complex ideas into intuitive, high-performance digital solutions that deliver real value. From concept to launch, I work closely with clients to ensure every project reflects innovation, reliability, and excellence.
 
 ###
 
